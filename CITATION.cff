@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "coin-flux: Gram-matrix flux, spectral monotonicity and minimum-error discrimination of three pure states"
+authors:
+  - family-names: Lam
+    given-names: Shing Hang
+version: 0.1.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/sevenperplexity/coin-flux"
